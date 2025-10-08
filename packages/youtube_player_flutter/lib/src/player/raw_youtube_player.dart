@@ -2,6 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 
@@ -78,6 +79,7 @@ class _RawYoutubePlayerState extends State<RawYoutubePlayer>
           mimeType: 'text/html',
         ),
         initialSettings: InAppWebViewSettings(
+          isInspectable: kDebugMode,
           userAgent: userAgent,
           mediaPlaybackRequiresUserGesture: false,
           transparentBackground: true,
